@@ -3,17 +3,18 @@
 ```json
 {
   "socketURL": "/",
-  "dirPath": "../RTCMultiConnection/",
+  "dirPath": "",
   "homePage": "/demos/index.html",
   "socketMessageEvent": "RTCMultiConnection-Message",
   "socketCustomEvent": "RTCMultiConnection-Custom-Message",
   "port": "9001",
-  "enableLogs": "true",
-  "autoRebootServerOnFailure": "true",
+  "enableLogs": "false",
+  "autoRebootServerOnFailure": "false",
   "isUseHTTPs": "false",
   "sslKey": "./fake-keys/privatekey.pem",
   "sslCert": "./fake-keys/certificate.pem",
   "sslCabundle": "",
+  "enableAdmin": "false",
   "adminUserName": "username",
   "adminPassword": "password"
 }
@@ -36,7 +37,7 @@
 }
 ```
 
-Keep `dirPath` empty to force same directory:
+Keep `dirPath` empty to force same directory: (i.e. `process.cwd()`)
 
 ```json
 {
