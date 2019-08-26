@@ -42,6 +42,7 @@ node server
 
 # Nginx/AWS/EC2
 
+* https://github.com/muaz-khan/RTCMultiConnection-Server/wiki/Nginx-Configuration
 * https://github.com/muaz-khan/RTCMultiConnection/issues/685#issuecomment-442492786
 
 # Express.js
